@@ -18,9 +18,9 @@ const SmartTecWebsite = () => {
           <div className="logo">
             <div className="logo-icon">
               {/* Replace with your actual logo */}
-              <img 
-                src="/logo.png" 
-                alt="SmartTec Analytics" 
+              <img
+                src="/logo.png"
+                alt="SmartTec Analytics"
                 className="logo-image"
                 onError={(e) => {
                   // Fallback if logo doesn't load
@@ -29,11 +29,11 @@ const SmartTecWebsite = () => {
                 }}
               />
               {/* Fallback emoji (hidden by default) */}
-              <span className="logo-fallback" style={{display: 'none', fontSize: '20px'}}>🧠</span>
+              <span className="logo-fallback" style={{ display: 'none', fontSize: '20px' }}>🧠</span>
             </div>
             <span className="logo-text">SmartTec Analytics</span>
           </div>
-          
+
           <ul className="nav-menu">
             <li><a onClick={() => scrollToSection('home')}>Home</a></li>
             <li><a onClick={() => scrollToSection('services')}>Services</a></li>
@@ -41,7 +41,7 @@ const SmartTecWebsite = () => {
             <li><a onClick={() => scrollToSection('contact')}>Contact</a></li>
           </ul>
 
-          <button 
+          <button
             className="mobile-menu-btn"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
@@ -65,10 +65,10 @@ const SmartTecWebsite = () => {
             Analytics Solutions
           </h1>
           <p>
-            Transform your business with intelligent chatbots, Agentic AI, and RAG systems. 
+            Transform your business with intelligent chatbots, Agentic AI, and RAG systems.
             We create AI solutions that understand your data and provide intelligent responses.
           </p>
-          
+
           <div className="hero-buttons">
             <button className="btn btn-primary" onClick={() => scrollToSection('services')}>
               Explore Services →
@@ -108,77 +108,85 @@ const SmartTecWebsite = () => {
           </div>
 
           <div className="services-grid">
+
+            {/* Card 1 - Agentic AI */}
             <div className="service-card">
               <div className="service-icon">🤖</div>
               <h3>Agentic AI</h3>
-              <p>Autonomous AI agents that can perform complex tasks and decision-making</p>
+              <p>Deploy autonomous AI agents that think, plan, and execute complex multi-step tasks — end to end.</p>
               <ul className="service-features">
-                <li><span className="check-icon">✓</span> Autonomous Task Execution</li>
-                <li><span className="check-icon">✓</span> Multi-Agent Systems</li>
-                <li><span className="check-icon">✓</span> Intelligent Automation</li>
-                <li><span className="check-icon">✓</span> Decision Making AI</li>
+                <li><span className="check-icon">✓</span> Autonomous AI Agents</li>
+                <li><span className="check-icon">✓</span> Complex Task Orchestration</li>
+                <li><span className="check-icon">✓</span> Multi-Agent Pipelines</li>
+                <li><span className="check-icon">✓</span> Real-Time Decision Making</li>
               </ul>
             </div>
 
+            {/* Card 2 - Chatbots  */}
             <div className="service-card">
               <div className="service-icon">💬</div>
-              <h3>Train Chatbots</h3>
-              <p>Custom-trained chatbots tailored to your business requirements</p>
+              <h3>Chatbot Development</h3>
+              <p>From custom-trained bots to RAG-powered and database-integrated systems — we build chatbots that truly understand your business.</p>
               <ul className="service-features">
-                <li><span className="check-icon">✓</span> Custom Training Data</li>
-                <li><span className="check-icon">✓</span> Domain-Specific Responses</li>
-                <li><span className="check-icon">✓</span> Multi-language Support</li>
-                <li><span className="check-icon">✓</span> Continuous Learning</li>
+                <li><span className="check-icon">✓</span> Custom-Trained Chatbots</li>
+                <li><span className="check-icon">✓</span> RAG-Based Systems</li>
+                <li><span className="check-icon">✓</span> Database-Integrated Bots</li>
+                <li><span className="check-icon">✓</span> Multi-Language & 24/7 Support</li>
               </ul>
             </div>
 
+            {/* Card 3 - Data Science */}
             <div className="service-card">
-              <div className="service-icon">📚</div>
-              <h3>RAG System Chatbots</h3>
-              <p>Retrieval-Augmented Generation chatbots for accurate, context-aware responses</p>
+              <div className="service-icon">🧬</div>
+              <h3>Data Science</h3>
+              <p>Unlock the full power of your data through advanced analytics, NLP, and computer vision technologies.</p>
               <ul className="service-features">
-                <li><span className="check-icon">✓</span> Document Retrieval</li>
-                <li><span className="check-icon">✓</span> Knowledge Base Integration</li>
-                <li><span className="check-icon">✓</span> Context-Aware Responses</li>
-                <li><span className="check-icon">✓</span> Real-time Updates</li>
+                <li><span className="check-icon">✓</span> Data Analysis & Visualization</li>
+                <li><span className="check-icon">✓</span> Natural Language Processing (NLP)</li>
+                <li><span className="check-icon">✓</span> Computer Vision</li>
+                <li><span className="check-icon">✓</span> Predictive Modeling</li>
               </ul>
             </div>
 
+            {/* Card 4 - Custom Web Dev & ERP */}
             <div className="service-card">
-              <div className="service-icon">🗄️</div>
-              <h3>Database-Integrated Chatbots</h3>
-              <p>AI chatbots that access and analyze your database to provide data-driven answers</p>
+              <div className="service-icon">💻</div>
+              <h3>Web Development & ERP Systems</h3>
+              <p>End-to-end custom web applications and enterprise ERP systems tailored to your operational needs.</p>
               <ul className="service-features">
-                <li><span className="check-icon">✓</span> Real-time Data Access</li>
-                <li><span className="check-icon">✓</span> SQL Query Generation</li>
-                <li><span className="check-icon">✓</span> Data Visualization</li>
-                <li><span className="check-icon">✓</span> Business Intelligence</li>
+                <li><span className="check-icon">✓</span> Custom Web Applications</li>
+                <li><span className="check-icon">✓</span> ERP System Development</li>
+                <li><span className="check-icon">✓</span> API Integration</li>
+                <li><span className="check-icon">✓</span> Scalable & Secure Solutions</li>
               </ul>
             </div>
 
+            {/* Card 5 - SEO */}
             <div className="service-card">
-              <div className="service-icon">👁️</div>
-              <h3>Computer Vision</h3>
-              <p>Image and video analysis with cutting-edge AI technology</p>
+              <div className="service-icon">🔍</div>
+              <h3>SEO Optimization</h3>
+              <p>Boost your online visibility and rank higher on search engines with data-driven SEO strategies.</p>
               <ul className="service-features">
-                <li><span className="check-icon">✓</span> Object Detection</li>
-                <li><span className="check-icon">✓</span> Image Classification</li>
-                <li><span className="check-icon">✓</span> Facial Recognition</li>
-                <li><span className="check-icon">✓</span> Video Analytics</li>
+                <li><span className="check-icon">✓</span> Keyword Research & Strategy</li>
+                <li><span className="check-icon">✓</span> On-Page & Off-Page SEO</li>
+                <li><span className="check-icon">✓</span> Technical SEO Audits</li>
+                <li><span className="check-icon">✓</span> Performance Analytics</li>
               </ul>
             </div>
 
+            {/* Card 6 - Social Media Marketing */}
             <div className="service-card">
-              <div className="service-icon">📊</div>
-              <h3>Data Analysis</h3>
-              <p>Comprehensive data analysis and visualization solutions</p>
+              <div className="service-icon">📱</div>
+              <h3>Social Media Marketing</h3>
+              <p>Grow your brand presence and engage your audience across all major social media platforms.</p>
               <ul className="service-features">
-                <li><span className="check-icon">✓</span> Data Visualization</li>
-                <li><span className="check-icon">✓</span> Business Intelligence</li>
-                <li><span className="check-icon">✓</span> Reporting Dashboards</li>
-                <li><span className="check-icon">✓</span> KPI Tracking</li>
+                <li><span className="check-icon">✓</span> Content Strategy & Creation</li>
+                <li><span className="check-icon">✓</span> Paid Ad Campaigns</li>
+                <li><span className="check-icon">✓</span> Community Management</li>
+                <li><span className="check-icon">✓</span> Analytics & Reporting</li>
               </ul>
             </div>
+
           </div>
         </div>
       </section>
@@ -190,16 +198,16 @@ const SmartTecWebsite = () => {
             <div className="about-text">
               <h2>About SmartTec Analytics</h2>
               <p>
-                We are a cutting-edge technology company specializing in Agentic AI, intelligent chatbots, 
-                RAG systems, and database-integrated AI solutions. Our team of experts creates intelligent 
+                We are a cutting-edge technology company specializing in Agentic AI, intelligent chatbots,
+                RAG systems, and database-integrated AI solutions. Our team of experts creates intelligent
                 conversational AI that transforms how businesses interact with their customers and data.
               </p>
               <p>
-                From custom-trained chatbots to autonomous AI agents, we help businesses automate 
-                customer service, streamline operations, and unlock insights from their databases 
+                From custom-trained chatbots to autonomous AI agents, we help businesses automate
+                customer service, streamline operations, and unlock insights from their databases
                 using advanced AI and machine learning technologies.
               </p>
-              
+
               <ul className="about-features">
                 <li>
                   <span className="star-icon">⭐</span>
@@ -215,23 +223,23 @@ const SmartTecWebsite = () => {
                 </li>
               </ul>
             </div>
-            
+
             <div className="about-visual">
               <div className="visual-grid">
                 <div className="visual-item">
-                  <div className="visual-icon" style={{color: '#06b6d4'}}>🧠</div>
+                  <div className="visual-icon" style={{ color: '#06b6d4' }}>🧠</div>
                   <h4>AI Innovation</h4>
                 </div>
                 <div className="visual-item">
-                  <div className="visual-icon" style={{color: '#3b82f6'}}>🗄️</div>
+                  <div className="visual-icon" style={{ color: '#3b82f6' }}>🗄️</div>
                   <h4>Data Excellence</h4>
                 </div>
                 <div className="visual-item">
-                  <div className="visual-icon" style={{color: '#8b5cf6'}}>👁️</div>
+                  <div className="visual-icon" style={{ color: '#8b5cf6' }}>👁️</div>
                   <h4>Vision Tech</h4>
                 </div>
                 <div className="visual-item">
-                  <div className="visual-icon" style={{color: '#10b981'}}>📊</div>
+                  <div className="visual-icon" style={{ color: '#10b981' }}>📊</div>
                   <h4>Analytics</h4>
                 </div>
               </div>
@@ -251,15 +259,15 @@ const SmartTecWebsite = () => {
           <div className="contact-content">
             <div className="contact-info">
               <h3>Contact Information</h3>
-              
+
               <div className="contact-item">
                 <span className="contact-icon">📧</span>
                 <div className="contact-details">
                   <p>Email</p>
-                  <p>info@smarttecanalytics.co</p>
+                  <p>SmartTecAnalytics@gmail.com</p>
                 </div>
               </div>
-              
+
               <div className="contact-item">
                 <span className="contact-icon">📞</span>
                 <div className="contact-details">
@@ -267,7 +275,7 @@ const SmartTecWebsite = () => {
                   <p>+971-569296322</p>
                 </div>
               </div>
-              
+
               <div className="contact-item">
                 <span className="contact-icon">📍</span>
                 <div className="contact-details">
@@ -282,15 +290,15 @@ const SmartTecWebsite = () => {
               <p>
                 Let's discuss how we can help transform your business with AI and machine learning solutions.
               </p>
-              
-              <button 
+
+              <button
                 className="email-btn"
                 onClick={() => window.open('mailto:smarttecanalytics@gmail.com', '_blank')}
               >
                 <span>📧</span>
                 <span>Email Us</span>
               </button>
-              
+
               <div className="why-choose">
                 <h4>Why Choose SmartTec Analytics?</h4>
                 <ul>
@@ -311,16 +319,16 @@ const SmartTecWebsite = () => {
           <div className="footer-logo">
             <div className="logo-icon">
               {/* Footer logo */}
-              <img 
-                src="/logo.png" 
-                alt="SmartTec Analytics" 
+              <img
+                src="/logo.png"
+                alt="SmartTec Analytics"
                 className="logo-image"
                 onError={(e) => {
                   e.target.style.display = 'none';
                   e.target.nextSibling.style.display = 'block';
                 }}
               />
-              <span className="logo-fallback" style={{display: 'none', fontSize: '16px'}}>🧠</span>
+              <span className="logo-fallback" style={{ display: 'none', fontSize: '16px' }}>🧠</span>
             </div>
             <span className="logo-text">SmartTec Analytics</span>
           </div>
